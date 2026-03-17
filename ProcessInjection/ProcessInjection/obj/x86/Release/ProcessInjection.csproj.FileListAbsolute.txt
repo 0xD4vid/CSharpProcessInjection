@@ -1,0 +1,7 @@
+C:\Users\Dave\Documents\Programming\C#Programs\Projects\ProcessInjection\ProcessInjection\bin\x86\Release\ProcessInjection.exe.config
+C:\Users\Dave\Documents\Programming\C#Programs\Projects\ProcessInjection\ProcessInjection\bin\x86\Release\ProcessInjection.exe
+C:\Users\Dave\Documents\Programming\C#Programs\Projects\ProcessInjection\ProcessInjection\bin\x86\Release\ProcessInjection.pdb
+C:\Users\Dave\Documents\Programming\C#Programs\Projects\ProcessInjection\ProcessInjection\obj\x86\Release\ProcessInjection.csproj.AssemblyReference.cache
+C:\Users\Dave\Documents\Programming\C#Programs\Projects\ProcessInjection\ProcessInjection\obj\x86\Release\ProcessInjection.csproj.CoreCompileInputs.cache
+C:\Users\Dave\Documents\Programming\C#Programs\Projects\ProcessInjection\ProcessInjection\obj\x86\Release\ProcessInjection.exe
+C:\Users\Dave\Documents\Programming\C#Programs\Projects\ProcessInjection\ProcessInjection\obj\x86\Release\ProcessInjection.pdb
